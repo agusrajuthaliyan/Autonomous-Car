@@ -1,0 +1,21 @@
+# Datasets and Outputs
+data/
+inference_results/
+
+# Jupyter Notebook Checkpoints and Metadata
+.ipynb_checkpoints/
+cells.txt
+
+# Python Environments and Cache
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+
+# IDE and OS Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
